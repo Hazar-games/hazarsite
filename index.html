@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hazar Games — We Make Games for the Soul</title>
+    <meta name="description" content="Hazar Games is a game studio based in Dubai, UAE. We create mobile games that bring happiness to people.">
+    <meta property="og:title" content="Hazar Games — Game Studio">
+    <meta property="og:description" content="We make games for the soul. Mobile game studio based in Dubai, UAE.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="logo">HAZAR<span>GAMES</span></a>
+            <div class="nav-links">
+                <a href="#games" data-i18n="nav.games">Games</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#publishing" data-i18n="nav.publishing">Publishing</a>
+                <a href="#partners" data-i18n="nav.partners">Partners</a>
+                <a href="#contact" class="nav-cta" data-i18n="nav.contact">Contact</a>
+                <div class="lang-switcher" id="langSwitcher">
+                    <button class="lang-current" id="langBtn">EN</button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button data-lang="en">English</button>
+                        <button data-lang="ru">Русский</button>
+                        <button data-lang="de">Deutsch</button>
+                        <button data-lang="fr">Français</button>
+                        <button data-lang="ar">العربية</button>
+                    </div>
+                </div>
+            </div>
+            <button class="burger" id="burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#games" data-i18n="nav.games">Games</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#publishing" data-i18n="nav.publishing">Publishing</a>
+        <a href="#partners" data-i18n="nav.partners">Partners</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <img src="logo.png" alt="Hazar Games" class="hero-logo" data-animate>
+            <h1 data-animate data-delay="100" data-i18n="hero.title" data-i18n-html="true">We make games<br><span class="gradient-text">for the soul</span></h1>
+            <p class="hero-sub" data-animate data-delay="200" data-i18n="hero.sub">Creating mobile and social games that bring happiness to millions of players worldwide</p>
+            <div class="hero-buttons" data-animate data-delay="300">
+                <a href="#games" class="btn btn-primary" data-i18n="hero.btn">Our Games</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games -->
+    <section class="section games" id="games">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag" data-i18n="games.tag">Portfolio</span>
+                <h2 data-i18n="games.title">Our Games</h2>
+            </div>
+            <div class="games-grid">
+                    <!-- Game 1: FarmLand — all 6 active -->
+                    <div class="game-card" data-animate data-delay="0">
+                        <div class="game-image">
+                            <img src="farmland.webp" alt="FarmLand">
+                        </div>
+                        <div class="game-info">
+                            <h3>FarmLand</h3>
+                            <p data-i18n="games.farmland">Build your dream farm on a sunny island! Grow crops, raise animals, trade with neighbors and complete exciting quests.</p>
+                            <div class="game-platforms">
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm.503-.382L14.5 7.5l-2.5 2.5L4.113 1.432zm10.893 8.2L17.9 12l-2.893 2.368L12.5 12l2.506-2.368zM4.113 22.568L12 14l2.5 2.5-8.387 6.068z"/></svg>Google Play</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-2V7.5H9V6h4.5v11z"/></svg>Yandex</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm3.42 9.16a8.2 8.2 0 0 1-3.42.74 8.2 8.2 0 0 1-3.42-.74 1.25 1.25 0 1 0-1.08 2.26c.93.44 1.93.73 2.95.87l-2.8 2.8a1.25 1.25 0 1 0 1.77 1.77L12 18.78l2.58 2.58a1.25 1.25 0 1 0 1.77-1.77l-2.8-2.8c1.02-.14 2.02-.43 2.95-.87a1.25 1.25 0 1 0-1.08-2.26z"/></svg>OK</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1V1zm12 0h10v10H13V1zM1 13h10v10H1V13zm12 0h10v10H13V13z"/></svg>MSN</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 8h20v8H2V8zm2 2v4h16v-4H4zm2 1h2v2H6v-2zm3 0h2v2H9v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2z"/></svg>Samsung</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game 2: Lost Land — Yandex active -->
+                    <div class="game-card" data-animate data-delay="100">
+                        <div class="game-image">
+                            <img src="lost-land.webp" alt="Lost Land">
+                        </div>
+                        <div class="game-info">
+                            <h3>Lost Land</h3>
+                            <p data-i18n="games.lostland">Start a new life on a mysterious island! Farm the land, harvest crops, build your homestead and uncover the island's secrets.</p>
+                            <div class="game-platforms">
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm.503-.382L14.5 7.5l-2.5 2.5L4.113 1.432zm10.893 8.2L17.9 12l-2.893 2.368L12.5 12l2.506-2.368zM4.113 22.568L12 14l2.5 2.5-8.387 6.068z"/></svg>Google Play</span>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-2V7.5H9V6h4.5v11z"/></svg>Yandex</a>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm3.42 9.16a8.2 8.2 0 0 1-3.42.74 8.2 8.2 0 0 1-3.42-.74 1.25 1.25 0 1 0-1.08 2.26c.93.44 1.93.73 2.95.87l-2.8 2.8a1.25 1.25 0 1 0 1.77 1.77L12 18.78l2.58 2.58a1.25 1.25 0 1 0 1.77-1.77l-2.8-2.8c1.02-.14 2.02-.43 2.95-.87a1.25 1.25 0 1 0-1.08-2.26z"/></svg>OK</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1V1zm12 0h10v10H13V1zM1 13h10v10H1V13zm12 0h10v10H13V13z"/></svg>MSN</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 8h20v8H2V8zm2 2v4h16v-4H4zm2 1h2v2H6v-2zm3 0h2v2H9v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2z"/></svg>Samsung</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game 3: Pixel Volley — Yandex active -->
+                    <div class="game-card" data-animate data-delay="200">
+                        <div class="game-image">
+                            <img src="pixel-valley.webp" alt="Pixel Volley">
+                        </div>
+                        <div class="game-info">
+                            <h3>Pixel Volley</h3>
+                            <p data-i18n="games.pixelvolley">Colorful match &amp; flow puzzle game! Connect pixels, solve levels and challenge your brain in this addictive casual game.</p>
+                            <div class="game-platforms">
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm.503-.382L14.5 7.5l-2.5 2.5L4.113 1.432zm10.893 8.2L17.9 12l-2.893 2.368L12.5 12l2.506-2.368zM4.113 22.568L12 14l2.5 2.5-8.387 6.068z"/></svg>Google Play</span>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-2V7.5H9V6h4.5v11z"/></svg>Yandex</a>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm3.42 9.16a8.2 8.2 0 0 1-3.42.74 8.2 8.2 0 0 1-3.42-.74 1.25 1.25 0 1 0-1.08 2.26c.93.44 1.93.73 2.95.87l-2.8 2.8a1.25 1.25 0 1 0 1.77 1.77L12 18.78l2.58 2.58a1.25 1.25 0 1 0 1.77-1.77l-2.8-2.8c1.02-.14 2.02-.43 2.95-.87a1.25 1.25 0 1 0-1.08-2.26z"/></svg>OK</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1V1zm12 0h10v10H13V1zM1 13h10v10H1V13zm12 0h10v10H13V13z"/></svg>MSN</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 8h20v8H2V8zm2 2v4h16v-4H4zm2 1h2v2H6v-2zm3 0h2v2H9v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2z"/></svg>Samsung</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game 4: Boom Arrow — Yandex, Facebook, Samsung active -->
+                    <div class="game-card" data-animate data-delay="300">
+                        <div class="game-image">
+                            <img src="boom-arrow.webp" alt="Boom Arrow">
+                        </div>
+                        <div class="game-info">
+                            <h3>Boom Arrow</h3>
+                            <p data-i18n="games.boomarrow">Logic arrow puzzle game! Rotate and direct arrows to solve tricky levels. Think ahead and find the right path!</p>
+                            <div class="game-platforms">
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm.503-.382L14.5 7.5l-2.5 2.5L4.113 1.432zm10.893 8.2L17.9 12l-2.893 2.368L12.5 12l2.506-2.368zM4.113 22.568L12 14l2.5 2.5-8.387 6.068z"/></svg>Google Play</span>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-2V7.5H9V6h4.5v11z"/></svg>Yandex</a>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm3.42 9.16a8.2 8.2 0 0 1-3.42.74 8.2 8.2 0 0 1-3.42-.74 1.25 1.25 0 1 0-1.08 2.26c.93.44 1.93.73 2.95.87l-2.8 2.8a1.25 1.25 0 1 0 1.77 1.77L12 18.78l2.58 2.58a1.25 1.25 0 1 0 1.77-1.77l-2.8-2.8c1.02-.14 2.02-.43 2.95-.87a1.25 1.25 0 1 0-1.08-2.26z"/></svg>OK</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1V1zm12 0h10v10H13V1zM1 13h10v10H1V13zm12 0h10v10H13V13z"/></svg>MSN</span>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 8h20v8H2V8zm2 2v4h16v-4H4zm2 1h2v2H6v-2zm3 0h2v2H9v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2z"/></svg>Samsung</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Game 5: Picture Flow — Yandex active -->
+                    <div class="game-card" data-animate data-delay="400">
+                        <div class="game-image">
+                            <img src="picture-flow.webp" alt="Picture Flow">
+                        </div>
+                        <div class="game-info">
+                            <h3>Picture Flow</h3>
+                            <p data-i18n="games.pictureflow">Beautiful jigsaw puzzle game! Piece together stunning images, relax and enjoy hundreds of unique puzzles.</p>
+                            <div class="game-platforms">
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .61-.92zm.503-.382L14.5 7.5l-2.5 2.5L4.113 1.432zm10.893 8.2L17.9 12l-2.893 2.368L12.5 12l2.506-2.368zM4.113 22.568L12 14l2.5 2.5-8.387 6.068z"/></svg>Google Play</span>
+                                <a href="#" class="platform-icon" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.5 15h-2V7.5H9V6h4.5v11z"/></svg>Yandex</a>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm3.42 9.16a8.2 8.2 0 0 1-3.42.74 8.2 8.2 0 0 1-3.42-.74 1.25 1.25 0 1 0-1.08 2.26c.93.44 1.93.73 2.95.87l-2.8 2.8a1.25 1.25 0 1 0 1.77 1.77L12 18.78l2.58 2.58a1.25 1.25 0 1 0 1.77-1.77l-2.8-2.8c1.02-.14 2.02-.43 2.95-.87a1.25 1.25 0 1 0-1.08-2.26z"/></svg>OK</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M1 1h10v10H1V1zm12 0h10v10H13V1zM1 13h10v10H1V13zm12 0h10v10H13V13z"/></svg>MSN</span>
+                                <span class="platform-icon soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 8h20v8H2V8zm2 2v4h16v-4H4zm2 1h2v2H6v-2zm3 0h2v2H9v-2zm3 0h2v2h-2v-2zm3 0h2v2h-2v-2z"/></svg>Samsung</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text" data-animate>
+                    <span class="section-tag" data-i18n="about.tag">About Us</span>
+                    <h2 data-i18n="about.title" data-i18n-html="true">Crafting joy<br>since day one</h2>
+                    <p data-i18n="about.text">Hazar Games is an indie game studio based in Dubai, UAE. We believe that games should bring genuine happiness to people. Our small but passionate team creates mobile games with soul — combining fun gameplay, beautiful art, and memorable experiences.</p>
+                </div>
+                <div class="about-stats" data-animate data-delay="150">
+                    <div class="stat">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label" data-i18n="about.games">Games Released</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="5" data-suffix="M+">0</div>
+                        <div class="stat-label" data-i18n="about.downloads">Downloads</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="10" data-suffix="+">0</div>
+                        <div class="stat-label" data-i18n="about.platforms">Platforms</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="50" data-suffix="+">0</div>
+                        <div class="stat-label" data-i18n="about.countries">Countries</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publishing & Investment -->
+    <section class="section publishing" id="publishing">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag" data-i18n="pub.tag">Publishing & Investment</span>
+                <h2 data-i18n="pub.title">Let's grow together</h2>
+            </div>
+            <div class="publish-grid">
+                <div class="publish-card" data-animate data-delay="0">
+                    <div class="publish-icon">$</div>
+                    <h3 data-i18n="pub.invest_title">Game Investment</h3>
+                    <p data-i18n="pub.invest_text">We invest in promising game projects at any stage — from prototype to soft launch. If you have a great idea and need funding to bring it to life, let's talk.</p>
+                </div>
+                <div class="publish-card" data-animate data-delay="100">
+                    <div class="publish-icon">P</div>
+                    <h3 data-i18n="pub.pub_title">Publishing</h3>
+                    <p data-i18n="pub.pub_text">We help studios publish and distribute their games across 10+ platforms worldwide. From store optimization to user acquisition — we handle the launch so you can focus on development.</p>
+                </div>
+            </div>
+            <div class="publish-cta" data-animate data-delay="300">
+                <p data-i18n="pub.cta">Have a game project? We'd love to hear your pitch.</p>
+                <a href="#contact" class="btn btn-primary" data-i18n="pub.btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="section partners" id="partners">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-tag" data-i18n="partners.tag">Partners</span>
+                <h2 data-i18n="partners.title">We work with</h2>
+            </div>
+            <div class="marquee" data-animate data-delay="100">
+                <div class="marquee-track">
+                    <div class="partner-logo">Facebook Gaming</div>
+                    <div class="partner-logo">Google Play</div>
+                    <div class="partner-logo">Unity Ads</div>
+                    <div class="partner-logo">IronSource</div>
+                    <div class="partner-logo">AppLovin</div>
+                    <div class="partner-logo">Facebook Gaming</div>
+                    <div class="partner-logo">Google Play</div>
+                    <div class="partner-logo">Unity Ads</div>
+                    <div class="partner-logo">IronSource</div>
+                    <div class="partner-logo">AppLovin</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-center" data-animate>
+                <span class="section-tag" data-i18n="contact.tag">Contact</span>
+                <h2 data-i18n="contact.title">Let's talk</h2>
+                <p data-i18n="contact.text">Have a project in mind or want to collaborate? We'd love to hear from you.</p>
+                <div class="contact-details">
+                    <div class="contact-item email-copy" id="emailCopy" data-email="ceo@hazargames.com">
+                        <div class="contact-icon">@</div>
+                        <span>ceo@hazargames.com</span>
+                        <button class="copy-btn" type="button" title="Copy email">Copy</button>
+                    </div>
+                    <a href="tel:+971504719807" class="contact-item">
+                        <div class="contact-icon">T</div>
+                        <span>+971 050 471 98 07</span>
+                    </a>
+                    <div class="contact-item">
+                        <div class="contact-icon">L</div>
+                        <span>Dubai, UAE</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <a href="#" class="logo">HAZAR<span>GAMES</span></a>
+                <p class="footer-copy">&copy; 2022 Hazar Games. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
