@@ -485,7 +485,7 @@ button, input, textarea { font-family: inherit; }
     background: rgba(108, 92, 231, 0.15);
 }
 
-a.platform-icon { cursor: pointer; }
+.platform-icon { cursor: pointer; }
 
 .platform-icon.soon {
     opacity: 0.4;
