@@ -206,8 +206,8 @@ function setLang(lang) {
     // Update lang button
     document.getElementById('langBtn').textContent = langNames[lang];
 
-    // Mark active in dropdown
-    document.querySelectorAll('#langDropdown button').forEach(btn => {
+    // Mark active in dropdown and mobile langs
+    document.querySelectorAll('#langDropdown button, #mobileLangs button').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
     });
 
@@ -240,17 +240,18 @@ document.addEventListener('DOMContentLoaded', () => {
         langDropdown.classList.toggle('open');
     });
 
-    // Language selection
-    langDropdown.addEventListener('click', (e) => {
+    // Language selection + close dropdown on any outside click
+    document.addEventListener('click', (e) => {
         const btn = e.target.closest('[data-lang]');
         if (btn) {
             setLang(btn.dataset.lang);
-            langDropdown.classList.remove('open');
+            const mobileMenu = document.getElementById('mobileMenu');
+            if (mobileMenu && mobileMenu.classList.contains('open')) {
+                mobileMenu.classList.remove('open');
+                document.getElementById('burger').classList.remove('active');
+                document.body.style.overflow = '';
+            }
         }
-    });
-
-    // Close on outside click
-    document.addEventListener('click', () => {
         langDropdown.classList.remove('open');
     });
 });
