@@ -8,7 +8,9 @@
     <meta property="og:title" content="Hazar Games — Game Studio">
     <meta property="og:description" content="We make games for the soul. Mobile game studio based in Dubai, UAE.">
     <meta property="og:type" content="website">
+    <link rel="icon" type="image/webp" href="logo.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -54,7 +56,7 @@
         <div class="hero-bg"></div>
         <div class="hero-particles" id="particles"></div>
         <div class="hero-content">
-            <img src="logo.png" alt="Hazar Games" class="hero-logo" data-animate>
+            <img src="logo.webp" alt="Hazar Games" class="hero-logo" data-animate width="400" height="400" fetchpriority="high">
             <h1 data-animate data-delay="100" data-i18n="hero.title" data-i18n-html="true">We make games<br><span class="gradient-text">for the soul</span></h1>
             <p class="hero-sub" data-animate data-delay="200" data-i18n="hero.sub">Creating mobile and social games that bring happiness to millions of players worldwide</p>
             <div class="hero-buttons" data-animate data-delay="300">
@@ -74,7 +76,7 @@
                     <!-- Game 1: FarmLand — all 6 active -->
                     <div class="game-card" data-animate data-delay="0">
                         <div class="game-image">
-                            <img src="farmland.webp" alt="FarmLand">
+                            <img src="farmland.webp" alt="FarmLand" loading="lazy" width="800" height="450">
                         </div>
                         <div class="game-info">
                             <h3>FarmLand</h3>
@@ -92,7 +94,7 @@
                     <!-- Game 2: Lost Land — Yandex active -->
                     <div class="game-card" data-animate data-delay="100">
                         <div class="game-image">
-                            <img src="lost-land.webp" alt="Lost Land">
+                            <img src="lost-land.webp" alt="Lost Land" loading="lazy" width="800" height="450">
                         </div>
                         <div class="game-info">
                             <h3>Lost Land</h3>
@@ -110,7 +112,7 @@
                     <!-- Game 3: Pixel Volley — Yandex active -->
                     <div class="game-card" data-animate data-delay="200">
                         <div class="game-image">
-                            <img src="pixel-valley.webp" alt="Pixel Volley">
+                            <img src="pixel-valley.webp" alt="Pixel Volley" loading="lazy" width="800" height="450">
                         </div>
                         <div class="game-info">
                             <h3>Pixel Volley</h3>
@@ -128,7 +130,7 @@
                     <!-- Game 4: Boom Arrow — Yandex, Facebook, Samsung active -->
                     <div class="game-card" data-animate data-delay="300">
                         <div class="game-image">
-                            <img src="boom-arrow.webp" alt="Boom Arrow">
+                            <img src="boom-arrow.webp" alt="Boom Arrow" loading="lazy" width="800" height="450">
                         </div>
                         <div class="game-info">
                             <h3>Boom Arrow</h3>
@@ -146,7 +148,7 @@
                     <!-- Game 5: Picture Flow — Yandex active -->
                     <div class="game-card" data-animate data-delay="400">
                         <div class="game-image">
-                            <img src="picture-flow.webp" alt="Picture Flow">
+                            <img src="picture-flow.webp" alt="Picture Flow" loading="lazy" width="800" height="450">
                         </div>
                         <div class="game-info">
                             <h3>Picture Flow</h3>
@@ -280,7 +282,7 @@
         </div>
     </footer>
 
-    <script src="i18n.js"></script>
-    <script src="script.js"></script>
+    <script src="i18n.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
